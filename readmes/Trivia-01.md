@@ -45,6 +45,6 @@ C: "68"
 
 Explicación:
 
-- El 4 y el 2, en este caso, se comportan como números enteros, y el "8" se composrta como una cadena.-
+- El 4 y el 2, en este caso, se comportan como números enteros, y el "8" se comporta como una cadena.-
 - Por lo tanto 4 + 2 es igual a 6. El resultado de 6 + "8" es "68".
 </details>

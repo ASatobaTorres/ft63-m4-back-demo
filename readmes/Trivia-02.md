@@ -23,7 +23,7 @@ Opciones:
 
 <details>
   <summary>Respuesta correcta...</summary>
-D (true false false)
+C (true false false)
 
 new Number () es un constructor de funciones incorporado.
 Aunque parece un número, no es realmente un número:
